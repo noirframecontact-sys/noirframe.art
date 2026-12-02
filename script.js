@@ -559,6 +559,10 @@ function ensureSiteNav() {
     '<button type="button" class="siteNav__link ui-frozen notranslate" data-nav-action="contact" translate="no">' +
     FU.NAV.KONTAKT +
     "</button>" +
+    '<button type="button" class="nf-radio-menu notranslate" data-nf-radio-open="compact" aria-label="NF Radio" translate="no">' +
+    '<img src="images/newspaper/radio.svg" alt="">' +
+    "<span>NF Radio</span>" +
+    "</button>" +
     "</div>" +
     "</div>" +
     "</div>";
@@ -1490,6 +1494,23 @@ function newspaperHomeHtml() {
     '<h2 class="npaper-headline">Fotografie.<br>Menschen.<br>Geschichten.</h2>' +
     '<p class="npaper-deck">Wir erzählen Geschichten in Bildern.</p>' +
     newspaperArchiveHtml() +
+    '<div class="nf-radio-dock" data-nf-radio-dock>' +
+    '<div class="nf-radio-stage">' +
+    '<div class="nf-radio-flip">' +
+    '<button type="button" class="nf-radio-face" data-nf-radio-open="home" aria-label="NF Radio">' +
+    '<img src="images/newspaper/radio.svg" alt="">' +
+    "</button>" +
+    '<div class="nf-radio-back" aria-hidden="true"></div>' +
+    "</div>" +
+    '<p class="nf-radio-tip" role="tooltip">Eigene Musikproduktion von NOIR FRAME</p>' +
+    "</div>" +
+    '<div class="nf-radio-copy">' +
+    '<p class="nf-radio-kicker">NF MUSIC</p>' +
+    '<p class="nf-radio-lead">Bilder haben einen Klang.</p>' +
+    '<p class="nf-radio-body">Eigene Musik. Individuelle Soundtracks. Für Menschen. Marken. Filme. Events.</p>' +
+    '<button type="button" class="nf-radio-listen" data-nf-radio-open="home">Anhören</button>' +
+    "</div>" +
+    "</div>" +
     "</div>" +
     '<figure class="npaper-photo">' +
     '<img src="images/newspaper/marcin-analog.jpg" alt="Marcin Porębski mit einer Contaflex" width="1024" height="683" fetchpriority="high" decoding="async">' +

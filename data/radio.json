@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "product": "NF RADIO",
+  "tracks": [
+    {
+      "id": "track-0001",
+      "number": 1,
+      "file": "Noir Frame-Ciemny Las.mp3",
+      "title": "Noir Frame-Ciemny Las",
+      "description": "",
+      "durationSec": 257.6,
+      "order": 1
+    },
+    {
+      "id": "track-0002",
+      "number": 2,
+      "file": "Noir Frame-Concrete Morning.mp3",
+      "title": "Noir Frame-Concrete Morning",
+      "description": "",
+      "durationSec": 199.6,
+      "order": 2
+    },
+    {
+      "id": "track-0003",
+      "number": 3,
+      "file": "Noir Frame-Dance of the Wedding.mp3",
+      "title": "Noir Frame-Dance of the Wedding",
+      "description": "",
+      "durationSec": 154.1,
+      "order": 3
+    },
+    {
+      "id": "track-0004",
+      "number": 4,
+      "file": "Noir Frame-Noir Frame.mp3",
+      "title": "Noir Frame-Noir Frame",
+      "description": "",
+      "durationSec": 356.4,
+      "order": 4
+    },
+    {
+      "id": "track-0005",
+      "number": 5,
+      "file": "Noir Frame-Nowy brud.mp3",
+      "title": "Noir Frame-Nowy brud",
+      "description": "",
+      "durationSec": 258.6,
+      "order": 5
+    },
+    {
+      "id": "track-0006",
+      "number": 6,
+      "file": "Noir Frame-Promo.mp3",
+      "title": "Noir Frame-Promo",
+      "description": "",
+      "durationSec": 40,
+      "order": 6
+    },
+    {
+      "id": "track-0007",
+      "number": 7,
+      "file": "Noir Frame-SAZ Tembur.mp3",
+      "title": "Noir Frame-SAZ Tembur",
+      "description": "",
+      "durationSec": 273.4,
+      "order": 7
+    },
+    {
+      "id": "track-0008",
+      "number": 8,
+      "file": "Noir Frame-Srilanka.mp3",
+      "title": "Noir Frame-Srilanka",
+      "description": "",
+      "durationSec": 234.1,
+      "order": 8
+    },
+    {
+      "id": "track-0009",
+      "number": 9,
+      "file": "Noir Frame-Turkisch Metal.mp3",
+      "title": "Noir Frame-Turkisch Metal",
+      "description": "",
+      "durationSec": 157.3,
+      "order": 9
+    }
+  ]
+}

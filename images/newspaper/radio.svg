@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="nfRadioTitle">
+  <title id="nfRadioTitle">NF Radio</title>
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a97852"/>
+      <stop offset="0.18" stop-color="#6d4b34"/>
+      <stop offset="0.55" stop-color="#4a3122"/>
+      <stop offset="1" stop-color="#2b1c13"/>
+    </linearGradient>
+    <linearGradient id="caseRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7c7a2"/>
+      <stop offset="0.35" stop-color="#8d6244"/>
+      <stop offset="1" stop-color="#3a2618"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a241c"/>
+      <stop offset="1" stop-color="#100e0c"/>
+    </linearGradient>
+    <radialGradient id="dial" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#ffe1a3"/>
+      <stop offset="0.45" stop-color="#e39a3a"/>
+      <stop offset="1" stop-color="#8a4e12"/>
+    </radialGradient>
+    <radialGradient id="knob" cx="38%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#f4f1ea"/>
+      <stop offset="0.45" stop-color="#9a9690"/>
+      <stop offset="1" stop-color="#3e3a36"/>
+    </radialGradient>
+    <pattern id="mesh" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#1a140f"/>
+      <circle cx="5" cy="5" r="1.7" fill="#0b0908"/>
+    </pattern>
+  </defs>
+  <g fill="none" stroke="none">
+    <path d="M78 86c-28 10-40 28-40 58v168c0 46 28 78 86 86h392c58-8 86-40 86-86V144c0-30-12-48-40-58-18-22-48-36-96-42H174c-48 6-78 20-96 42z" fill="url(#caseRim)"/>
+    <path d="M92 98c-22 8-32 22-32 46v160c0 38 22 64 70 72h380c48-8 70-34 70-72V144c0-24-10-38-32-46-16-16-42-28-82-34H174c-40 6-66 18-82 34z" fill="url(#case)"/>
+    <path d="M118 78h404c28 0 46 14 52 36v18H66V114c6-22 24-36 52-36z" fill="url(#face)"/>
+    <path d="M150 46h250c18 0 28 8 32 20H118c4-12 14-20 32-20z" fill="#241910"/>
+    <rect x="78" y="132" width="484" height="214" rx="18" fill="#16130f"/>
+    <rect x="92" y="146" width="456" height="92" rx="8" fill="url(#dial)"/>
+    <g stroke="#6a3a10" stroke-width="1.4">
+      <path d="M108 168h424M108 188h424M108 208h424"/>
+    </g>
+    <g fill="#4a2a0c" font-family="Impact, Arial Narrow, sans-serif" font-size="15">
+      <text x="118" y="164">88</text>
+      <text x="176" y="164">92</text>
+      <text x="234" y="164">96</text>
+      <text x="292" y="164">100</text>
+      <text x="356" y="164">104</text>
+      <text x="420" y="164">108</text>
+      <text x="108" y="230">530</text>
+      <text x="176" y="230">700</text>
+      <text x="250" y="230">900</text>
+      <text x="330" y="230">1200</text>
+      <text x="420" y="230">1600</text>
+    </g>
+    <text x="108" y="186" fill="#5c3410" font-family="Impact, Arial Narrow, sans-serif" font-size="13">FM</text>
+    <text x="470" y="186" fill="#5c3410" font-family="Impact, Arial Narrow, sans-serif" font-size="13">MHz</text>
+    <text x="108" y="214" fill="#5c3410" font-family="Impact, Arial Narrow, sans-serif" font-size="13">MW</text>
+    <text x="478" y="214" fill="#5c3410" font-family="Impact, Arial Narrow, sans-serif" font-size="13">kHz</text>
+    <path d="M318 150v84" stroke="#c41212" stroke-width="3"/>
+    <rect x="92" y="248" width="250" height="84" rx="8" fill="url(#mesh)"/>
+    <rect x="168" y="274" width="54" height="32" rx="4" fill="#d9d3c8" stroke="#5c5348"/>
+    <text x="195" y="296" text-anchor="middle" fill="#1a120c" font-family="Impact, Arial Narrow, sans-serif" font-size="16">NF</text>
+    <circle cx="470" cy="286" r="38" fill="url(#knob)"/>
+    <circle cx="470" cy="286" r="8" fill="#2c2926"/>
+    <path d="M470 258v16" stroke="#2c2926" stroke-width="3"/>
+    <circle cx="430" cy="338" r="12" fill="url(#knob)"/>
+    <circle cx="508" cy="338" r="12" fill="url(#knob)"/>
+    <text x="126" y="118" fill="#f6f1e8" font-family="Impact, Arial Narrow, sans-serif" font-size="34">NF</text>
+    <text x="188" y="118" fill="#cc0000" font-family="Impact, Arial Narrow, sans-serif" font-size="34">RADIO</text>
+    <text x="392" y="108" fill="#efe6d6" font-family="Arial Narrow, Arial, sans-serif" font-size="13" letter-spacing="1.5">NOIR FRAME</text>
+    <text x="392" y="126" fill="#efe6d6" font-family="Arial Narrow, Arial, sans-serif" font-size="13" letter-spacing="1.5">PRODUCTION</text>
+    <path d="M430 78c70-46 150-58 196-52" stroke="#8d8174" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="628" cy="24" r="7" fill="#6e655c"/>
+  </g>
+</svg>
