@@ -8,6 +8,7 @@ const HERO_HOLD_MS = 3000;
 
 /* Dark Side — set false before production push */
 const DARK_SIDE_ENABLED = true;
+const DARK_SIDE_MATRIX_ENABLED = true;
 /* Blog / BTS — true gdy są wpisy w data/blog.json i gotowe na menu */
 const BLOG_ENABLED = true;
 const DARK_FADE_IN_MS = 1000;
@@ -3198,7 +3199,12 @@ function isPortraitMobile() {
 }
 
 function ensureDarkSideOverlay() {
-  if (darkSideOverlay && document.getElementById("darkSideClockStage")) {
+  if (
+    darkSideOverlay &&
+    (DARK_SIDE_MATRIX_ENABLED
+      ? document.getElementById("nfMatrixRoot")
+      : document.getElementById("darkSideClockStage"))
+  ) {
     return;
   }
 
@@ -3214,15 +3220,16 @@ function ensureDarkSideOverlay() {
   darkSideOverlay.className = "darkSideOverlay";
   darkSideOverlay.style.opacity = "0";
   darkSideOverlay.style.visibility = "hidden";
-  darkSideOverlay.innerHTML =
-    '<div class="darkSideRotateGate" aria-live="polite">' +
-    DARK_ROTATE_ICON +
-    "<p>Obróć telefon</p>" +
-    "</div>" +
-    darkSideClockStageHtml() +
-    '<div class="darkSideStage">' +
-    '<video class="darkSideVideo" id="darkSideVideo" playsinline preload="auto"></video>' +
-    "</div>";
+  darkSideOverlay.innerHTML = DARK_SIDE_MATRIX_ENABLED
+    ? '<div class="nf-matrix" id="nfMatrixRoot"></div>'
+    : '<div class="darkSideRotateGate" aria-live="polite">' +
+      DARK_ROTATE_ICON +
+      "<p>Obróć telefon</p>" +
+      "</div>" +
+      darkSideClockStageHtml() +
+      '<div class="darkSideStage">' +
+      '<video class="darkSideVideo" id="darkSideVideo" playsinline preload="auto"></video>' +
+      "</div>";
 
   document.documentElement.appendChild(darkSideOverlay);
   darkSideVideo = document.getElementById("darkSideVideo");
@@ -3408,10 +3415,21 @@ function enterDarkSide() {
   clearDarkSideTimers();
   resetDarkSideVideo();
 
-  darkSideOverlay.classList.remove("is-exiting", "is-visible", "is-video", "is-clock");
+  darkSideOverlay.classList.remove("is-exiting", "is-visible", "is-video", "is-clock", "is-matrix");
   darkSideOverlay.classList.add("is-active");
   updateSiteNavVisibility();
   updateDarkSideOrientation();
+
+  if (DARK_SIDE_MATRIX_ENABLED && window.NfMatrix) {
+    if (window.nfRadio && window.nfRadio.audio) {
+      window.nfRadio.audio.pause();
+    }
+    darkSideOverlay.classList.add("is-visible", "is-matrix");
+    window.NfMatrix.start(document.getElementById("nfMatrixRoot"), {
+      onComplete: exitDarkSide
+    });
+    return;
+  }
 
   requestAnimationFrame(function () {
     requestAnimationFrame(function () {
@@ -3460,6 +3478,9 @@ function exitDarkSide() {
 
   clearDarkSideTimers();
   stopDarkSideClockScene();
+  if (window.NfMatrix) {
+    window.NfMatrix.stop();
+  }
   exitDarkSideFullscreen();
   darkSideOverlay.classList.add("is-exiting");
   darkSideOverlay.classList.remove("is-visible", "is-video", "is-clock");
@@ -3482,6 +3503,7 @@ function exitDarkSide() {
       "is-visible",
       "is-video",
       "is-clock",
+      "is-matrix",
       "darkSideOverlay--portrait"
     );
     resetDarkSideVideo();
